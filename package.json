@@ -1,0 +1,48 @@
+{
+  "name": "@local/pi-fleet",
+  "version": "0.1.6",
+  "type": "module",
+  "description": "Recursive, bounded subagent fleets for Pi",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "subagents"
+  ],
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ]
+  },
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "publishConfig": {
+    "registry": "http://127.0.0.1:4873/"
+  },
+  "engines": {
+    "node": ">=22.19"
+  },
+  "scripts": {
+    "check": "tsc --noEmit && npm run lint",
+    "lint": "oxlint --deny-warnings src",
+    "test": "vitest run"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-agent-core": "*",
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*",
+    "typebox": "*"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-agent-core": "1.5.2",
+    "@earendil-works/pi-ai": "1.5.2",
+    "@earendil-works/pi-coding-agent": "1.5.2",
+    "@types/node": "^22.19.19",
+    "oxlint": "^1.94.0",
+    "typebox": "1.3.27",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.12"
+  }
+}
